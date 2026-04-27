@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Wild Remodeling LLC | Heritage Craftsman Remodeling</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&amp;family=Instrument+Sans:wght@400;500;600&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-tertiary-container": "#a98e4d",
+                    "on-secondary-container": "#fffbff",
+                    "surface-container-lowest": "#ffffff",
+                    "surface-container": "#efeeea",
+                    "on-primary-fixed-variant": "#2f476c",
+                    "on-background": "#1b1c1a",
+                    "inverse-surface": "#2f312e",
+                    "on-secondary": "#ffffff",
+                    "secondary-fixed": "#ffdad6",
+                    "surface-container-high": "#e9e8e4",
+                    "on-error-container": "#93000a",
+                    "on-surface-variant": "#44474e",
+                    "primary-container": "#0e2a4d",
+                    "on-secondary-fixed": "#410002",
+                    "error": "#ba1a1a",
+                    "on-tertiary-fixed-variant": "#594408",
+                    "tertiary-container": "#372800",
+                    "surface-bright": "#faf9f5",
+                    "on-tertiary": "#ffffff",
+                    "surface-tint": "#475f85",
+                    "background": "#faf9f5",
+                    "surface-dim": "#dbdad6",
+                    "inverse-on-surface": "#f2f1ed",
+                    "on-error": "#ffffff",
+                    "surface-variant": "#e3e2df",
+                    "surface-container-low": "#f4f4f0",
+                    "primary-fixed-dim": "#afc8f3",
+                    "on-tertiary-fixed": "#251a00",
+                    "primary": "#001531",
+                    "secondary": "#bb0314",
+                    "surface-container-highest": "#e3e2df",
+                    "outline-variant": "#c4c6cf",
+                    "secondary-fixed-dim": "#ffb4ab",
+                    "on-primary-container": "#7a92bb",
+                    "tertiary-fixed-dim": "#e2c37c",
+                    "tertiary-fixed": "#ffdf98",
+                    "surface": "#faf9f5",
+                    "tertiary": "#1e1400",
+                    "primary-fixed": "#d5e3ff",
+                    "outline": "#74777f",
+                    "on-surface": "#1b1c1a",
+                    "inverse-primary": "#afc8f3",
+                    "secondary-container": "#e02a29",
+                    "on-primary": "#ffffff",
+                    "error-container": "#ffdad6",
+                    "on-primary-fixed": "#001b3c",
+                    "on-secondary-fixed-variant": "#93000c"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "spacing": {
+                    "section-gap": "120px",
+                    "gutter": "24px",
+                    "container-max": "1280px",
+                    "unit": "8px",
+                    "margin-page": "48px"
+            },
+            "fontFamily": {
+                    "body-md": ["Instrument Sans"],
+                    "headline-lg": ["Fraunces"],
+                    "display-xl": ["Fraunces"],
+                    "body-lg": ["Instrument Sans"],
+                    "headline-md": ["Fraunces"],
+                    "label-sm": ["JetBrains Mono"]
+            },
+            "fontSize": {
+                    "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "headline-lg": ["48px", {"lineHeight": "1.2", "fontWeight": "600"}],
+                    "display-xl": ["64px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "headline-md": ["32px", {"lineHeight": "1.3", "fontWeight": "500"}],
+                    "label-sm": ["12px", {"lineHeight": "1.0", "letterSpacing": "0.05em", "fontWeight": "500"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .noise-overlay {
+            position: fixed;
+            top: 0; left: 0; width: 100%; height: 100%;
+            pointer-events: none;
+            opacity: 0.03;
+            z-index: 9999;
+            background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");
+        }
+        .blueprint-border {
+            border: 1px solid rgba(240, 208, 136, 0.3);
+        }
+    </style>
+</head>
+<body class="bg-background text-on-surface font-body-md overflow-x-hidden">
+<div class="noise-overlay"></div>
+<!-- TopAppBar -->
+<header class="bg-stone-50/95 fixed top-0 z-50 w-full border-b border-[#f0d088]/20 backdrop-blur-md flex justify-between items-center px-6 py-4 md:px-12">
+<div class="text-xl font-bold tracking-tighter text-[#0e2a4d] font-serif">Wild Remodeling LLC</div>
+<nav class="hidden md:flex items-center gap-8">
+<a class="text-[#0e2a4d] border-b border-[#f0d088] pb-1 font-semibold transition-colors duration-300" href="#">Home</a>
+<a class="text-stone-500 font-medium hover:text-[#0e2a4d] transition-colors duration-300" href="#">Services</a>
+<a class="text-stone-500 font-medium hover:text-[#0e2a4d] transition-colors duration-300" href="#">About</a>
+<a class="text-stone-500 font-medium hover:text-[#0e2a4d] transition-colors duration-300" href="#">Portfolio</a>
+<a class="text-stone-500 font-medium hover:text-[#0e2a4d] transition-colors duration-300" href="#">Contact</a>
+</nav>
+<button class="bg-[#0e2a4d] text-[#f0d088] px-6 py-2 font-label-sm text-label-sm uppercase tracking-widest hover:opacity-90 active:scale-[0.99] transition-all">
+            Free Estimate
+        </button>
+</header>
+<main>
+<!-- Hero Section -->
+<section class="relative min-h-screen flex items-center pt-20 overflow-hidden">
+<div class="absolute inset-0 z-0">
+<img alt="Luxury kitchen interior" class="w-full h-full object-cover" data-alt="Luxurious high-end kitchen remodel featuring marble countertops, custom cabinetry, and warm golden lighting in a spacious open-concept home" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDWeOzSihMJdJGaDhVNh7dKGDRMCE3tJ9wCAcwSVXknbcyI1m49nbwKLi9B7ZV2Aj_AzZleReoULbLtZtcNWvj8R9C_UMxclqZnSqQxJ7yRouhrAfu-CTeIIVZfiC7ssuL4MJ0nzgEQtwTKdRBsVjQGYiHJRjQwoClCeOO4AN_Od9C6DdFdmvNkz7oV1qnLdMGkNh9hfAwUagt_cDuwP3RyO2_bgdipExtC8uBNSmsuIJAyav1nhhCP-RyuXgyfj_F9NWZEPc3L-g"/>
+<div class="absolute inset-0 bg-stone-900/40 mix-blend-multiply"></div>
+</div>
+<div class="container mx-auto px-6 md:px-12 relative z-10">
+<div class="max-w-3xl">
+<span class="font-label-sm text-label-sm uppercase tracking-[0.2em] text-[#f0d088] mb-6 block">Legacy of Excellence</span>
+<h1 class="font-display-xl text-display-xl text-white mb-6">Refining the Heart of Your Home</h1>
+<p class="font-body-lg text-body-lg text-stone-100 mb-10 max-w-xl">
+                        Bespoke kitchen, bath, and whole-home remodeling crafted with architectural precision. Serving Southwest Florida with a heritage of master craftsmanship.
+                    </p>
+<div class="flex flex-col sm:flex-row gap-4">
+<button class="bg-[#0e2a4d] text-[#f0d088] px-8 py-4 font-label-sm text-label-sm uppercase tracking-widest hover:bg-opacity-90 transition-all blueprint-border">
+                            Free Estimate
+                        </button>
+<button class="border border-white/30 text-white px-8 py-4 font-label-sm text-label-sm uppercase tracking-widest hover:bg-white/10 transition-all backdrop-blur-sm">
+                            View Portfolio
+                        </button>
+</div>
+</div>
+</div>
+</section>
+<!-- Services Section -->
+<section class="py-section-gap container mx-auto px-6 md:px-12">
+<div class="flex flex-col md:flex-row justify-between items-end mb-16 gap-8">
+<div class="max-w-2xl">
+<span class="font-label-sm text-label-sm uppercase tracking-widest text-on-tertiary-container mb-4 block">Our Expertise</span>
+<h2 class="font-headline-lg text-headline-lg text-primary">Master Renovations Tailored to Your Vision</h2>
+</div>
+<p class="font-body-md text-stone-500 max-w-sm">From structural integrity to aesthetic perfection, we handle every detail of your interior transformation.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
+<!-- Kitchen -->
+<div class="group border border-stone-200 hover:border-[#f0d088] transition-all duration-500 bg-white p-8">
+<div class="mb-8 overflow-hidden h-64 relative">
+<img alt="Modern Kitchen" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="Sleek modern kitchen featuring dark wood custom cabinets and white marble island under elegant pendant lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBCM7amDqQzqaqNFxax7r8daBYVwwBG5C6lRcYdfYOdoubaNK0_VPmPjNjf_4mpHbrJ5GoKKCY0OfbR1ciwnRATviTtMBctvcTxTE4mHYHQHLvVgciKtYdda2dDf-7gmHvEKpRkCOdrlLtvtxD7D4wYhuuEcCCXG6Q7EIIKGaVFVJUtSc_nZHMDCyoHXRcdrZ15qLfK8ByUfiEQNYKKUHqrcZZTclyJin2KHKddCnwVIo9wUqvIrlvlQS5gDl5_qeWQpWncybDpNA"/>
+</div>
+<div class="flex items-center gap-3 mb-4">
+<span class="material-symbols-outlined text-[#0e2a4d]" data-icon="cooking">cooking</span>
+<h3 class="font-headline-md text-body-lg font-bold">Kitchen Remodeling</h3>
+</div>
+<p class="font-body-md text-stone-600 mb-6">Epicurean spaces designed for gathering, featuring custom cabinetry and premium stone surfaces.</p>
+<a class="font-label-sm text-label-sm uppercase tracking-widest text-[#0e2a4d] flex items-center gap-2 group-hover:gap-4 transition-all" href="#">
+                        Explore Service <span class="material-symbols-outlined text-sm" data-icon="arrow_forward">arrow_forward</span>
+</a>
+</div>
+<!-- Bathroom -->
+<div class="group border border-stone-200 hover:border-[#f0d088] transition-all duration-500 bg-white p-8">
+<div class="mb-8 overflow-hidden h-64 relative">
+<img alt="Luxury Bathroom" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="Spa-like bathroom interior with a freestanding soaking tub, neutral tiles, and minimalist brass fixtures" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDQ5BbnFEwNjHhnLVn1wLFDTr_PjJu4zfXkXO_OMv9iPJfYs8uIYlFED1xEexP3Fn3Xtgx9zt3HjHIXyjt7CK3hh-JLZQrY44Hlhi3OJBLvF0m8Lz31IRs0xaNhUYcU5z3F1oT15U7NQjCZIwLcUOpjBgBRKOegHy-TxgdM-MZyjwPWrqt77313Fe9hXHEIZokJIHoynXh4c18ndOrN2zxr6430my4PCAMujhhWdUxeDmopgxRUBbDNY0_WaZMsEq_xuE7fF5U0zg"/>
+</div>
+<div class="flex items-center gap-3 mb-4">
+<span class="material-symbols-outlined text-[#0e2a4d]" data-icon="bathtub">bathtub</span>
+<h3 class="font-headline-md text-body-lg font-bold">Bathroom Remodeling</h3>
+</div>
+<p class="font-body-md text-stone-600 mb-6">Transforming private quarters into spa-like retreats with high-end fixtures and master tile work.</p>
+<a class="font-label-sm text-label-sm uppercase tracking-widest text-[#0e2a4d] flex items-center gap-2 group-hover:gap-4 transition-all" href="#">
+                        Explore Service <span class="material-symbols-outlined text-sm" data-icon="arrow_forward">arrow_forward</span>
+</a>
+</div>
+<!-- Whole Home -->
+<div class="group border border-stone-200 hover:border-[#f0d088] transition-all duration-500 bg-white p-8">
+<div class="mb-8 overflow-hidden h-64 relative">
+<img alt="Whole Home Remodel" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="Wide shot of a luxury living and dining area after a comprehensive high-end renovation featuring seamless flooring and custom woodwork" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAt9rfY7jHGRojBNu7qSsBijMh1TH3rk8pl9eAZkK7dX3qtwkzdSvdFooONUE1tVcjUXoOnYzsOsNouL75jFQrB1RHCtre6K-ZBxipzQBwm-4tmLaA6qhfCt1dmzIGljNBe-UMvZF0ApO1JxPGsEAjLnrBW8jTz3jLmUVLEq-sogE1h8E-DRvUNHNPnVmWh5T9Y5kx9VF_m_JUT-1Is81iOqwdn7OyKnApHEheeYamWxLBA2k-VZW154R1IHwnlHvDgnRGBaP9I4w"/>
+</div>
+<div class="flex items-center gap-3 mb-4">
+<span class="material-symbols-outlined text-[#0e2a4d]" data-icon="home_appliance">home_iot_device</span>
+<h3 class="font-headline-md text-body-lg font-bold">Whole-Home Renovation</h3>
+</div>
+<p class="font-body-md text-stone-600 mb-6">Cohesive structural and interior overhauls that breathe new life into your entire residence.</p>
+<a class="font-label-sm text-label-sm uppercase tracking-widest text-[#0e2a4d] flex items-center gap-2 group-hover:gap-4 transition-all" href="#">
+                        Explore Service <span class="material-symbols-outlined text-sm" data-icon="arrow_forward">arrow_forward</span>
+</a>
+</div>
+</div>
+</section>
+<!-- Craftsmanship Highlight -->
+<section class="bg-surface-container-low py-section-gap">
+<div class="container mx-auto px-6 md:px-12">
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+<div class="relative">
+<div class="blueprint-border p-4 absolute -top-8 -left-8 w-64 h-64 -z-10"></div>
+<img alt="Craftsmanship tools" class="w-full h-[600px] object-cover grayscale brightness-75" data-alt="Close-up of vintage carpentry tools, blueprints, and high-quality wood samples in a professional workshop setting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuApHA1vufjvqAaOWQ8WVwPWI5pO_H8UB4Ls_5iTXAgR2YbU12ISM7nZazYC_uYxBKIK9sfyGszGJi6hs90DzqaY0LZfunHVlemOZyJ05z_8fPa5K8u42DzidEaIMCGkDtgRLkA_j48opctUveMZVEPtXp9oL4vzWcQTUuoV7Ff4oGGIgHDnBG76Auyn_LMmwv7W-4Le-1XeZM1vdm03NUksYaMpe_q5h1xr4Dwkxbba-xNsLDW6Y4fz7BP_xJT2aILFzHJWkvpNIQ"/>
+<div class="absolute bottom-8 right-8 bg-[#0e2a4d] text-[#f0d088] p-10 max-w-xs blueprint-border">
+<span class="font-display-xl text-4xl block mb-2 italic">Est. 2024</span>
+<p class="font-label-sm text-xs uppercase tracking-widest leading-relaxed">Built on generations of structural expertise.</p>
+</div>
+</div>
+<div>
+<span class="font-label-sm text-label-sm uppercase tracking-widest text-[#a98e4d] mb-6 block">The Wild Standards</span>
+<h2 class="font-headline-lg text-headline-lg text-primary mb-8">Structural Integrity Meets Interior Elegance</h2>
+<div class="space-y-10">
+<div class="flex gap-6">
+<span class="font-headline-md text-3xl text-[#f0d088] opacity-50">01</span>
+<div>
+<h4 class="font-bold text-lg mb-2">Uncompromising Quality</h4>
+<p class="text-stone-500">We source premium materials and employ master craftsmen who treat every home as their own legacy project.</p>
+</div>
+</div>
+<div class="flex gap-6">
+<span class="font-headline-md text-3xl text-[#f0d088] opacity-50">02</span>
+<div>
+<h4 class="font-bold text-lg mb-2">Radical Honesty</h4>
+<p class="text-stone-500">Transparent pricing, realistic timelines, and open communication from initial blueprint to final walkthrough.</p>
+</div>
+</div>
+<div class="flex gap-6">
+<span class="font-headline-md text-3xl text-[#f0d088] opacity-50">03</span>
+<div>
+<h4 class="font-bold text-lg mb-2">Family-Owned Heritage</h4>
+<p class="text-stone-500">A local Southwest Florida company that values long-term relationships over short-term transactions.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- About/Sister Company -->
+<section class="py-section-gap container mx-auto px-6 md:px-12 text-center">
+<div class="max-w-3xl mx-auto">
+<span class="font-label-sm text-label-sm uppercase tracking-widest text-[#a98e4d] mb-6 block">Our Heritage</span>
+<h2 class="font-headline-lg text-headline-lg text-primary mb-8">A Legacy of Trust Under One Roof</h2>
+<p class="font-body-lg text-stone-600 mb-12 italic leading-relaxed">
+                    "Wild Remodeling LLC was born from the success of Wild Roofing LLC. After years of protecting Florida homes from the outside, we are bringing the same standard of craftsmanship and integrity to the spaces where your family's memories are made."
+                </p>
+<div class="inline-flex flex-col items-center">
+<div class="h-1px w-24 bg-[#f0d088] mb-6"></div>
+<p class="font-label-sm text-label-sm uppercase tracking-widest text-primary mb-2">The Wild Promise</p>
+<p class="text-stone-400 text-sm">Professional. Proven. Premium.</p>
+</div>
+</div>
+</section>
+<!-- CTA Section -->
+<section class="mb-section-gap container mx-auto px-6 md:px-12">
+<div class="bg-primary-container p-12 md:p-24 relative overflow-hidden flex flex-col md:flex-row items-center justify-between gap-12">
+<div class="relative z-10 text-center md:text-left">
+<h2 class="font-display-xl text-white text-5xl mb-6">Begin Your Journey to a Refined Home</h2>
+<p class="text-on-primary-container font-body-lg text-lg max-w-xl">
+                        Schedule a complimentary consultation with our design team to discuss your project requirements and receive a detailed heritage estimate.
+                    </p>
+</div>
+<div class="relative z-10">
+<button class="bg-[#f0d088] text-[#0e2a4d] px-12 py-5 font-label-sm text-label-sm uppercase tracking-[0.2em] font-bold hover:bg-white transition-all shadow-xl active:scale-95">
+                        Schedule Consultation
+                    </button>
+</div>
+<!-- Abstract Design Element -->
+<div class="absolute -right-20 -bottom-20 w-96 h-96 border-4 border-[#f0d088]/10 rounded-full"></div>
+<div class="absolute -left-10 -top-10 w-48 h-48 border border-[#f0d088]/5"></div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-[#0e2a4d] border-t border-[#f0d088]/10">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-12 px-8 py-16 max-w-7xl mx-auto">
+<div>
+<div class="text-lg font-bold text-[#f0d088] font-serif mb-6">Wild Remodeling LLC</div>
+<p class="font-serif text-stone-300 text-sm leading-relaxed mb-6">
+                    Master craftsmanship and architectural integrity for the modern Florida home. 
+                </p>
+<div class="flex gap-4">
+<span class="material-symbols-outlined text-[#f0d088] cursor-pointer hover:text-white transition-all" data-icon="facebook">social_leaderboard</span>
+<span class="material-symbols-outlined text-[#f0d088] cursor-pointer hover:text-white transition-all" data-icon="photo_camera">photo_camera</span>
+</div>
+</div>
+<div>
+<span class="font-mono text-[10px] tracking-widest uppercase text-stone-400 block mb-6">Affiliates</span>
+<ul class="space-y-4">
+<li><a class="text-stone-400 hover:text-[#f0d088] transition-colors font-serif" href="#">Wild Roofing</a></li>
+<li><a class="text-stone-400 hover:text-[#f0d088] transition-colors font-serif" href="#">Heritage Supply Co.</a></li>
+</ul>
+</div>
+<div>
+<span class="font-mono text-[10px] tracking-widest uppercase text-stone-400 block mb-6">Services</span>
+<ul class="space-y-4">
+<li><a class="text-stone-400 hover:text-[#f0d088] transition-colors font-serif" href="#">Residential Services</a></li>
+<li><a class="text-stone-400 hover:text-[#f0d088] transition-colors font-serif" href="#">Commercial Remodeling</a></li>
+</ul>
+</div>
+<div>
+<span class="font-mono text-[10px] tracking-widest uppercase text-stone-400 block mb-6">Legal</span>
+<ul class="space-y-4">
+<li><a class="text-stone-400 hover:text-[#f0d088] transition-colors font-serif" href="#">Privacy Policy</a></li>
+<li><a class="text-stone-400 hover:text-[#f0d088] transition-colors font-serif" href="#">Terms of Service</a></li>
+</ul>
+</div>
+</div>
+<div class="max-w-7xl mx-auto px-8 py-8 border-t border-[#f0d088]/5 flex flex-col md:flex-row justify-between items-center gap-4">
+<p class="font-serif text-stone-400 text-xs">© 2024 Wild Remodeling LLC. A Heritage Craftsman Company.</p>
+<p class="font-mono text-[10px] tracking-widest text-[#f0d088] uppercase">SWFL Licensed &amp; Insured</p>
+</div>
+</footer>
+</body></html>
